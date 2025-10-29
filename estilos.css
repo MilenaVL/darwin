@@ -1,0 +1,101 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', sans-serif; /* Mantenemos la fuente original */
+background-color: #f4f4f4; /* Fondo más claro */
+color: #333;
+}
+
+.contenedor {
+/* Eliminamos display: flex */
+max-width: 700px; /* Ancho cómodo para una sola columna */
+margin: 20px auto;
+background-color: white;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+padding: 30px; /* Aplicamos el padding directamente al contenedor */
+}
+
+h1 {
+color: #134074;
+font-size: 26px;
+text-align: center;
+margin-bottom: 5px;
+}
+
+h2 {
+font-size: 16px;
+color: #666;
+margin-bottom: 20px;
+text-align: center;
+font-weight: normal;
+}
+
+.seccion {
+margin-bottom: 20px;
+}
+
+/* Estilo unificado para los títulos de sección (H3) */
+.seccion h3 {
+background-color: #134074;
+color: white;
+font-size: 16px;
+padding: 6px 10px;
+margin-top: 15px;
+margin-bottom: 8px;
+}
+
+.seccion p,
+.seccion ul {
+font-size: 13px;
+color: #333;
+line-height: 1.5;
+}
+
+.seccion ul {
+list-style-type: disc;
+margin-left: 20px;
+}
+
+/* Estilos para lista de Aptitudes/Habilidades */
+.lista {
+list-style-type: disc;
+margin-top: 5px;
+margin-left: 20px;
+font-size: 13px;
+color: #333;
+}
+
+/* Estilo para enlaces (email) */
+a {
+    color: #134074;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/*
+ * --------------------------------
+ * BOTÓN DE DESCARGA
+ * --------------------------------
+ */
+#btnPDF {
+background-color: #134074;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 5px;
+cursor: pointer;
+transition: background 0.3s ease;
+/* Estilos removidos del HTML: el CSS se encarga de todo */
+}
+
+#btnPDF:hover {
+background-color: #0d2c52;
+}

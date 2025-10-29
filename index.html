@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <title>Hoja de Vida - Darwin Martín Guevara Zurita</title>
+ <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="contenedor" id="cv">
+      <h1>DARWIN MARTÍN GUEVARA ZURITA</h1>
+      <h2>Repartidor de Paquetería y Logística</h2>
+    <br>
+
+    <div class="seccion">
+      <h3>CONTACTO Y DATOS</h3>
+      <p><strong>Teléfono:</strong> 697 702 145 | 
+         <strong>Email:</strong> <a href="mailto:darwinmartinguerarazurita@gmail.com">darwinmartinguerarazurita@gmail.com</a></p>
+      <p><strong>Dirección:</strong> Calle Argueso 19 interior 1 izquierdo, Madrid-España</p>
+      <p><strong>Nacionalidad:</strong> Peruana | <strong>ID:</strong> Z3355225J | <strong>Estado Civil:</strong> Soltero</p>
+    </div>
+
+    <div class="seccion">
+      <h3>RESUMEN PROFESIONAL</h3>
+      <p>Persona responsable y honesta con experiencia en el manejo y entrega de paquetes en 
+      zonas urbanas y rurales. Poseo habilidades en el uso de tecnología para el rastreo de envíos, 
+      así como en la planificación de rutas para asegurar entregas rápidas y seguras. 
+      Busco integrarme a un equipo de trabajo que valora mi puntualidad y dedicación en la entrega de 
+      paquetería.</p>
+    </div>
+
+    <div class="seccion">
+      <h3>APTITUDES</h3>
+        <ul>
+          <li>Flexibilidad y adaptabilidad</li>
+          <li>Organización y gestión del tiempo</li>
+          <li>Amabilidad y simpatía</li>
+          <li>Puntualidad y honestidad</li>
+          <li>Manejo de GPS</li>
+        </ul>
+    </div>
+
+  <div class="seccion">
+  <h3>HISTORIAL LABORAL</h3>
+
+  <p><strong>07/2025 - 10/2025: Repartidor de paquetería</strong><br>Scoting</p>
+    <ul>
+      <li>Entrega de los productos en forma rápida, segura y puntual.</li>
+      <li>Planificación de la ruta más eficiente para agilizar la entrega de mercancías.</li>
+      <li>Cumplimiento de rutas de entrega asignadas garantizando tiempos y satisfacción del cliente.</li>
+    </ul>
+  
+  <p><strong>03/2025 - 06/2025: Ayudante de albañilería/construcción</strong><br>Madrid-España</p>
+    <ul>
+      <li>Apoyo en los trabajos de construcción y albañilería para cumplir con los cronogramas del proyecto.</li>
+    </ul>
+  
+  <p><strong>12/2003 - 05/2005: Ayudante de cocina</strong><br>Restaurante La Isla, Piura-Perú</p>
+    <ul>
+      <li>Ayuda a los responsables de cocina en la elaboración y preparación de los alimentos y platos.</li>
+    </ul>
+  
+  <p><strong>01/2000 - 05/2003: Atención al público</strong><br>Bazar Librería, Piura-Perú</p>
+    <ul>
+      <li>Atención personalizada a clientes ofreciendo productos que cubran sus necesidades.</li>
+    </ul>
+ </div>
+
+  <div class="seccion">
+      <h3>FORMACIÓN</h3>
+        <ul>
+          <li><strong>04/2000 - 04/2002: Mecánica de motos: Mecánico</strong>
+            <br>
+            Instituto Superior Tecnológico Almirante Miguel Grau - Perú</li>
+        </ul>
+  </div>
+    
+</div>
+
+<div style="text-align: center; margin: 20px;">
+ <button id="btnPDF">
+  Descargar en PDF
+ </button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+     document.getElementById("btnPDF").addEventListener("click", () => {
+     const elemento = document.getElementById("cv");
+     // Opciones para la descarga
+     const opciones = {
+     margin:0.3,
+     filename:'Hoja_de_Vida_Darwin_Guevara.pdf',
+     image:{ type: 'jpeg', quality: 0.98 },
+     html2canvas:{ scale: 2 },
+     jsPDF:{ unit: 'in', format: 'letter', orientation: 'portrait' }
+     };
+     html2pdf().set(opciones).from(elemento).save();
+     });
+    </script>
+
+</body>
+</html>
